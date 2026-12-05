@@ -20,6 +20,7 @@ const int dcr_input_2 = 8;
 const int dc_speed = 255;
 
 const int shuffle_seconds = 10;
+const int shuffle_side_delay = 1;
 
 const int steps_per_revolution = 2048;
 const int rpm = 15;
@@ -43,6 +44,8 @@ void shuffleCards() {
   analogWrite(dcr_enable_pin, dc_speed);
 
   digitalWrite(dcl_input_2, HIGH);
+
+  delay(1000 * shuffle_side_delay);
   digitalWrite(dcr_input_2, HIGH);
 
   delay(1000 * shuffle_seconds);
