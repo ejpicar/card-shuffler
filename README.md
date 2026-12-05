@@ -6,6 +6,13 @@ An automated card shuffler developed as part of our EGR1000L final engineering p
 
 Our team designed and built a functional card shuffler which combines two stacks of cards into a single center pile. The machine features three mechanical animations, including a flag mechanism to indicate completion.
 
+## Project Showcase
+
+<p align="left">
+<img src="images/shuffler-exterior.jpg" width="200">
+<img src="images/base-wiring.jpg" width="200">
+</p>
+
 ## My Contributions
 
 As the Systems Engineer, I was responsible for:
